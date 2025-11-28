@@ -1,10 +1,10 @@
 {
-  "name": "@just-every/mcp-read-website-fast",
+  "name": "@iflow-mcp/mcp-read-website-fast",
   "version": "0.1.20",
   "description": "Markdown Content Preprocessor - Fetch web pages, extract content, convert to clean Markdown",
   "main": "dist/index.js",
   "bin": {
-    "mcp-read-website-fast": "bin/mcp-read-website.js"
+    "iflow-mcp_mcp-read-website-fast": "bin/mcp-read-website.js"
   },
   "files": [
     "dist/**/*",
